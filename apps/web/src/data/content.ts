@@ -10,6 +10,17 @@ export function section(title: string): Block[] {
   while (end < sourceBlocks.length && !headings.includes(sourceBlocks[end].text || '')) end++;
   return sourceBlocks.slice(start + 1, end);
 }
+/** The Word document prefixes many lines with emoji (📈 ✅ 🎁 …). Strip them for display; the source archive keeps them verbatim. */
+const leadingEmoji = /^[\p{Extended_Pictographic}️‍\s]+/u;
+export const plain = (text = '') => text.replace(leadingEmoji, '').trim();
+/** "Title: description" source lines → { title, text }. */
+const titled = (text: string) => { const clean = plain(text); const at = clean.indexOf(':'); return at < 0 ? { title: clean, text: '' } : { title: clean.slice(0, at).trim(), text: clean.slice(at + 1).trim() }; };
+export function progressMetrics() {
+  return (section('MEASURABLE PROGRESS YOU CAN SEE').find(b => b.rows)?.rows?.slice(1) ?? []).map(([title, shows]) => ({ title, shows }));
+}
+export function learningPackage() {
+  return section('YOUR CHILD RECEIVES MORE THAN JUST CLASSES').filter(b => b.text?.startsWith('✅')).map(b => titled(b.text!));
+}
 export const programs = [
   { age: '6–8', title: 'Brain Sprouts', description: 'Building the Foundation for Lifelong Learning', skills: ['Foundation for lifelong learning habits','Joyful introduction to memory and focus games','Early academic confidence building','Enhanced curiosity and question-asking skills'] },
   { age: '9–11', title: 'Brain Explorers', description: 'Applying Skills to Academic Success', skills: ['Direct application to school subjects begins','Team competition skills development','Creative problem-solving in group projects','Strong foundation for middle school challenges'] },
