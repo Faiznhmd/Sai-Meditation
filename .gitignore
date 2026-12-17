@@ -10,3 +10,8 @@ playwright-report/
 apps/api/src/generated/
 .local-test/
 .test-db/
+
+# Claude local memory files (never commit)
+CLAUDE.md
+CLAUDE.local.md
+.claude/
