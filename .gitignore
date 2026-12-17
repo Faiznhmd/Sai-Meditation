@@ -1,0 +1,12 @@
+node_modules/
+.next/
+dist/
+.env
+.env.local
+*.tsbuildinfo
+test-results/
+playwright-report/
+.npm-cache/
+apps/api/src/generated/
+.local-test/
+.test-db/

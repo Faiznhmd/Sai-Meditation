@@ -1,0 +1,420 @@
+generator client {
+  provider = "prisma-client"
+  output = "../src/generated/prisma"
+}
+datasource db {
+  provider = "postgresql"
+}
+model User {
+  id String @id @default(uuid())
+  name String
+  email String @unique
+  passwordHash String
+  createdAt DateTime @default(now())
+  sessions Session[]
+  role Role @default(PARENT)
+  disabled Boolean @default(false)
+  partnerId String?
+  partner Partner? @relation(fields: [partnerId], references: [id])
+  learners Learner[]
+  trainer Trainer?
+  resets PasswordReset[]
+  notifications Notification[]
+}
+model Session {
+  id String @id @default(uuid())
+  userId String
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  expiresAt DateTime
+  @@index([userId])
+  @@index([expiresAt])
+}
+enum Role {
+  FOUNDER
+  PROGRAM_DIRECTOR
+  OPERATIONS
+  MARKETING
+  TRAINER
+  ASSISTANT
+  PARTNER
+  PARENT
+  LEARNER
+}
+enum ReviewStatus {
+  DRAFT
+  REVIEW
+  APPROVED
+  REJECTED
+  PUBLISHED
+  REVOKED
+}
+model PasswordReset {
+  id String @id @default(uuid())
+  tokenHash String @unique
+  userId String
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  expiresAt DateTime
+  usedAt DateTime?
+}
+model Partner {
+  id String @id @default(uuid())
+  name String
+  type String
+  contactEmail String
+  application String
+  status ReviewStatus @default(REVIEW)
+  brandCompliant Boolean @default(false)
+  curriculumCompliant Boolean @default(false)
+  reportingCompliant Boolean @default(false)
+  renewalAt DateTime?
+  createdAt DateTime @default(now())
+  users User[]
+  cohorts Cohort[]
+  reviews PartnerReview[]
+}
+model PartnerReview {
+  id String @id @default(uuid())
+  partnerId String
+  partner Partner @relation(fields: [partnerId], references: [id])
+  reviewerId String
+  notes String
+  approved Boolean
+  reviewedAt DateTime @default(now())
+}
+model Trainer {
+  id String @id @default(uuid())
+  userId String @unique
+  user User @relation(fields: [userId], references: [id])
+  application String
+  status ReviewStatus @default(REVIEW)
+  backgroundStatus String @default("PENDING")
+  lwCertified Boolean @default(false)
+  ycCertified Boolean @default(false)
+  level Int @default(0)
+  deliveredCohorts Int @default(0)
+  mentoredTrainers Int @default(0)
+  curriculumContribution Boolean @default(false)
+  qualityContribution Boolean @default(false)
+  modules TrainerModule[]
+}
+model TrainerModule {
+  id String @id @default(uuid())
+  trainerId String
+  trainer Trainer @relation(fields: [trainerId], references: [id])
+  number Int
+  evidence String
+  approved Boolean @default(false)
+  @@unique([trainerId, number])
+}
+model Program {
+  id String @id
+  name String
+  minAge Int
+  maxAge Int
+  sessionCount Int
+  maxCapacity Int
+  homeMin Int
+  homeMax Int
+  description String
+  curriculum Curriculum[]
+  cohorts Cohort[]
+}
+model Curriculum {
+  id String @id @default(uuid())
+  programId String
+  program Program @relation(fields: [programId], references: [id])
+  number Int
+  theme String
+  veda String
+  dao String
+  kami String
+  science String
+  @@unique([programId, number])
+}
+model Learner {
+  id String @id @default(uuid())
+  parentId String
+  parent User @relation(fields: [parentId], references: [id])
+  name String
+  birthDate DateTime @db.Date
+  createdAt DateTime @default(now())
+  consents Consent[]
+  enrolments Enrolment[]
+  @@index([parentId])
+}
+model Consent {
+  id String @id @default(uuid())
+  learnerId String
+  learner Learner @relation(fields: [learnerId], references: [id])
+  type String
+  granted Boolean
+  signerName String
+  policyVersion String
+  signedAt DateTime @default(now())
+  @@index([learnerId, type])
+}
+model Cohort {
+  id String @id @default(uuid())
+  name String
+  programId String
+  program Program @relation(fields: [programId], references: [id])
+  partnerId String?
+  partner Partner? @relation(fields: [partnerId], references: [id])
+  trainerId String
+  assistantId String
+  location String
+  startsAt DateTime
+  endsAt DateTime
+  capacity Int
+  status String @default("DRAFT")
+  graduationDetails String @default("")
+  sessions CohortSession[]
+  enrolments Enrolment[]
+  @@index([partnerId])
+  @@index([trainerId])
+  @@index([assistantId])
+}
+model CohortSession {
+  id String @id @default(uuid())
+  cohortId String
+  cohort Cohort @relation(fields: [cohortId], references: [id])
+  number Int
+  startsAt DateTime
+  durationMinutes Int @default(135)
+  plan String @default("")
+  attendance Attendance[]
+  @@unique([cohortId, number])
+}
+model Enrolment {
+  id String @id @default(uuid())
+  learnerId String
+  learner Learner @relation(fields: [learnerId], references: [id])
+  cohortId String
+  cohort Cohort @relation(fields: [cohortId], references: [id])
+  status String @default("ENROLLED")
+  createdAt DateTime @default(now())
+  attendance Attendance[]
+  practices Practice[]
+  assessments Assessment[]
+  entries LearningEntry[]
+  certificates Certificate[]
+  @@unique([learnerId, cohortId])
+}
+model Attendance {
+  id String @id @default(uuid())
+  enrolmentId String
+  enrolment Enrolment @relation(fields: [enrolmentId], references: [id])
+  sessionId String
+  session CohortSession @relation(fields: [sessionId], references: [id])
+  present Boolean
+  recordedBy String
+  @@unique([enrolmentId, sessionId])
+}
+model Practice {
+  id String @id @default(uuid())
+  enrolmentId String
+  enrolment Enrolment @relation(fields: [enrolmentId], references: [id])
+  day DateTime @db.Date
+  minutes Int
+  note String
+  @@unique([enrolmentId, day])
+}
+model LearningEntry {
+  id String @id @default(uuid())
+  enrolmentId String
+  enrolment Enrolment @relation(fields: [enrolmentId], references: [id])
+  authorId String
+  type String
+  title String
+  body String
+  createdAt DateTime @default(now())
+  @@index([enrolmentId, type])
+}
+model Assessment {
+  id String @id @default(uuid())
+  enrolmentId String
+  enrolment Enrolment @relation(fields: [enrolmentId], references: [id])
+  assessorId String
+  attendance Float
+  homePractice Float
+  skills Float
+  conduct Float
+  focus Float
+  memory Float
+  calm Float
+  balance Float
+  imagination Float
+  score Float
+  attended Int
+  allSkills Boolean
+  leadership Boolean
+  mentorship Boolean
+  excellenceProject Boolean
+  masteryProject Boolean
+  communityProject Boolean
+  evidence String
+  status ReviewStatus @default(REVIEW)
+  createdAt DateTime @default(now())
+  certificates Certificate[]
+  @@index([enrolmentId, createdAt])
+}
+model CertificateTemplate {
+  id String @id
+  title String
+  program String
+  level String
+  borderColor String
+  body String
+  status ReviewStatus @default(DRAFT)
+  version Int @default(1)
+  certificates Certificate[]
+}
+model Certificate {
+  id String @id
+  templateId String
+  template CertificateTemplate @relation(fields: [templateId], references: [id])
+  enrolmentId String?
+  enrolment Enrolment? @relation(fields: [enrolmentId], references: [id])
+  assessmentId String?
+  assessment Assessment? @relation(fields: [assessmentId], references: [id])
+  recipientName String
+  publicLabel String?
+  recipientUserId String?
+  partnerId String?
+  issuedBy String
+  issuedAt DateTime @default(now())
+  status ReviewStatus @default(APPROVED)
+  legacy Boolean @default(false)
+  reason String?
+  snapshot Json
+  @@index([enrolmentId])
+}
+model Content {
+  id String @id @default(uuid())
+  slug String @unique
+  category String
+  title String
+  body String
+  status ReviewStatus @default(DRAFT)
+  evidence String @default("")
+  consentReference String @default("")
+  seoDescription String @default("")
+  imagePath String?
+  updatedAt DateTime @updatedAt
+  versions ContentVersion[]
+  @@index([category, status])
+}
+model ContentVersion {
+  id String @id @default(uuid())
+  contentId String
+  content Content @relation(fields: [contentId], references: [id])
+  authorId String
+  snapshot Json
+  createdAt DateTime @default(now())
+}
+model Resource {
+  id String @id @default(uuid())
+  title String
+  category String
+  body String
+  version Int @default(1)
+  status ReviewStatus @default(DRAFT)
+  fileId String?
+  audience Role[]
+  versions ResourceVersion[]
+}
+model ResourceVersion {
+  id String @id @default(uuid())
+  resourceId String
+  resource Resource @relation(fields: [resourceId], references: [id])
+  snapshot Json
+  authorId String
+  createdAt DateTime @default(now())
+}
+model Media {
+  id String @id @default(uuid())
+  filename String
+  mime String
+  storageKey String @unique
+  bytes Int
+  ownerId String
+  public Boolean @default(false)
+  consentReference String @default("")
+  createdAt DateTime @default(now())
+}
+model Offering {
+  id String @id @default(uuid())
+  title String @unique
+  format String
+  amount Decimal? @db.Decimal(12,2)
+  currency String @default("INR")
+  status ReviewStatus @default(DRAFT)
+}
+model Booking {
+  id String @id @default(uuid())
+  name String
+  email String
+  phone String
+  childAge Int
+  program String
+  preferredAt DateTime
+  mode String
+  consent Boolean
+  status String @default("REQUESTED")
+  confirmedAt DateTime?
+  note String @default("")
+  createdAt DateTime @default(now())
+  @@index([status, preferredAt])
+}
+model Enquiry {
+  id String @id @default(uuid())
+  name String
+  email String
+  category String
+  message String
+  status String @default("OPEN")
+  createdAt DateTime @default(now())
+}
+model Notification {
+  id String @id @default(uuid())
+  userId String
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  title String
+  body String
+  readAt DateTime?
+  createdAt DateTime @default(now())
+}
+model QualityReview {
+  id String @id @default(uuid())
+  type String
+  subjectId String
+  dueAt DateTime
+  completedAt DateTime?
+  notes String
+  reviewerId String
+  @@index([dueAt, completedAt])
+}
+model DataRequest {
+  id String @id @default(uuid())
+  userId String
+  type String
+  reason String
+  status String @default("REQUESTED")
+  resolution String @default("")
+  createdAt DateTime @default(now())
+}
+model AuditLog {
+  id String @id @default(uuid())
+  actorId String
+  action String
+  entity String
+  entityId String
+  details Json
+  createdAt DateTime @default(now())
+  @@index([entity, entityId])
+}
+model Setting {
+  key String @id
+  value Json
+  updatedAt DateTime @updatedAt
+}

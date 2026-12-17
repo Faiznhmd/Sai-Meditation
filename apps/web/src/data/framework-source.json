@@ -1,0 +1,1935 @@
+[
+    {
+        "text":  "VDKS BRAIN GYM - COMPLETE BASIC FRAMEWORK DOCUMENT",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Programs: Little Warriors (Ages 6–11) \u0026 Young Champions (Ages 12–17)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Under Veda Dao Kami Science",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Document Version: 1.0Parent Brand: Veda Dao Kami Science (VDK Science)Division: VDKS Brain GymDate: 2026",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "1. EXECUTIVE SUMMARY",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "VDKS Brain Gym is the education division of Veda Dao Kami Science. It delivers structured, age-appropriate brain training programs built on the Four-Stream Method:",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Stream",
+                         "Civilization",
+                         "Core Contribution"
+                     ],
+                     [
+                         "Veda",
+                         "India",
+                         "Attention, focus, inner stillness"
+                     ],
+                     [
+                         "Dao",
+                         "China",
+                         "Flow, calm, natural balance"
+                     ],
+                     [
+                         "Kami",
+                         "Japan",
+                         "Daily practice, craft, gratitude"
+                     ],
+                     [
+                         "Science",
+                         "Modern",
+                         "Memory, neuroplasticity, brain discovery"
+                     ]
+                 ]
+    },
+    {
+        "text":  "Two Programs:",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Little Warriors — Ages 6–11 — 9 weekends",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Young Champions — Ages 12–17 — 12 weeks",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Parent Brand Endorsement: Every program, certificate, and material carries the line: A Veda Dao Kami Science Program",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "2. BRAND ARCHITECTURE",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "text",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "VEDA DAO KAMI SCIENCE (Parent Brand)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "│",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "├── SAI Meditation (Flagship Methodology — Adults)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "│",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "└── VDKS BRAIN GYM (Education Division)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "    │",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "    ├── Little Warriors (Ages 6–11)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "    │   └── 9-Weekend Program",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "    │       └── Bronze / Silver / Gold / Platinum Certification",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "    │",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "    └── Young Champions (Ages 12–17)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "        └── 12-Week Program",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "            └── Foundation / Flow / Mastery / Leadership Certification",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "2.1 Naming Rules",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Element",
+                         "Rule"
+                     ],
+                     [
+                         "Parent Brand",
+                         "Always \"Veda Dao Kami Science\" or \"VDK Science\""
+                     ],
+                     [
+                         "Division",
+                         "\"VDKS Brain Gym\""
+                     ],
+                     [
+                         "Program Names",
+                         "\"Little Warriors\" and \"Young Champions\""
+                     ],
+                     [
+                         "Endorsement Line",
+                         "\"A Veda Dao Kami Science Program\""
+                     ],
+                     [
+                         "Certificate IDs",
+                         "VDK-BG-[Program]-[Level]-[Number]"
+                     ],
+                     [
+                         "Verification URL",
+                         "www.vedadaokamiscience.com/verify"
+                     ]
+                 ]
+    },
+    {
+        "text":  "3. DIVISION OVERVIEW — VDKS BRAIN GYM",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Element",
+                         "Details"
+                     ],
+                     [
+                         "Division Name",
+                         "VDKS Brain Gym"
+                     ],
+                     [
+                         "Parent Brand",
+                         "Veda Dao Kami Science"
+                     ],
+                     [
+                         "Purpose",
+                         "Brain training and cognitive development for children and teens, rooted in the Four-Stream Method"
+                     ],
+                     [
+                         "Tagline",
+                         "Train Your Brain. Build Your Future."
+                     ],
+                     [
+                         "Audience",
+                         "Children (6–11), Teens (12–17), Parents, Schools, Coaching Partners"
+                     ],
+                     [
+                         "Delivery",
+                         "Weekend programs, school partnerships, certified trainers"
+                     ],
+                     [
+                         "Certification",
+                         "Four-level progression per program"
+                     ],
+                     [
+                         "Verification",
+                         "Online certificate verification system"
+                     ]
+                 ]
+    },
+    {
+        "text":  "4. THE FOUR-STREAM METHOD (CORE PEDAGOGY)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "4.1 The Four Streams",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Stream",
+                         "Civilization",
+                         "Principle",
+                         "Application for Children"
+                     ],
+                     [
+                         "Veda",
+                         "India",
+                         "Attention is the foundation of learning",
+                         "Focus games, breath awareness, stillness practice"
+                     ],
+                     [
+                         "Dao",
+                         "China",
+                         "Flow is natural; forcing fails",
+                         "Calm activities, movement flow, non-stress learning"
+                     ],
+                     [
+                         "Kami",
+                         "Japan",
+                         "Practice is craft; small steps build mastery",
+                         "Daily practice, gratitude rituals, craftsmanship"
+                     ],
+                     [
+                         "Science",
+                         "Modern",
+                         "The brain is plastic; evidence guides method",
+                         "Memory science, neuroplasticity, attention research"
+                     ]
+                 ]
+    },
+    {
+        "text":  "4.2 The Five Super Skills",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Skill",
+                         "Primary Stream",
+                         "Secondary Stream"
+                     ],
+                     [
+                         "Super Focus",
+                         "Veda",
+                         "Science"
+                     ],
+                     [
+                         "Super Memory",
+                         "Science",
+                         "Dao"
+                     ],
+                     [
+                         "Super Calm",
+                         "Dao",
+                         "Veda"
+                     ],
+                     [
+                         "Super Balance",
+                         "Kami",
+                         "Dao"
+                     ],
+                     [
+                         "Super Imagination",
+                         "Veda",
+                         "Kami + Science"
+                     ]
+                 ]
+    },
+    {
+        "text":  "4.3 The Seven-Second Rule (Child Adaptation)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "The adult SAI Meditation uses a seven-second hold. For children, the rule is adapted:",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Age Group",
+                         "Hold Time",
+                         "Method"
+                     ],
+                     [
+                         "Ages 6–8",
+                         "3–5 seconds",
+                         "Visualize + say aloud"
+                     ],
+                     [
+                         "Ages 9–11",
+                         "5–7 seconds",
+                         "Visualize + whisper"
+                     ],
+                     [
+                         "Ages 12–17",
+                         "7 seconds",
+                         "Visualize + silent intention"
+                     ]
+                 ]
+    },
+    {
+        "text":  "Principle: The child holds a positive image or intention briefly, without strain. This trains attention without pressure.",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "4.4 The Heart-First Principle (Child Adaptation)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "The adult SAI Meditation teaches that the heart is the first organ formed at conception. For children, this becomes:",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "\"Your heart is your superpower.\"When you focus from your heart, your brain listens.",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "This is taught through simple breath-and-heart exercises, not metaphysical claims.",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "5. PROGRAM 1: LITTLE WARRIORS (AGES 6–11)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "5.1 Program Overview",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Element",
+                         "Details"
+                     ],
+                     [
+                         "Program Name",
+                         "Little Warriors"
+                     ],
+                     [
+                         "Subtitle",
+                         "The Four-Stream Brain Gym"
+                     ],
+                     [
+                         "Age Group",
+                         "6–11 years"
+                     ],
+                     [
+                         "Duration",
+                         "9 Weekends"
+                     ],
+                     [
+                         "Format",
+                         "Weekend sessions (2–3 hours) + daily home practice (5–10 minutes)"
+                     ],
+                     [
+                         "Certification Levels",
+                         "Bronze (70–79%), Silver (80–89%), Gold (90–99%), Platinum (100%)"
+                     ],
+                     [
+                         "Tagline",
+                         "Train Your Brain Like a Superhero!"
+                     ],
+                     [
+                         "Endorsement",
+                         "A Veda Dao Kami Science Program"
+                     ]
+                 ]
+    },
+    {
+        "text":  "5.2 Program Objectives",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "By the end of the 9-weekend program, each child will be able to:",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Sustain focused attention for longer periods",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Use memory techniques to recall information more easily",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Calm themselves using breath and movement",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Improve balance and body awareness",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Express creative imagination with confidence",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "5.3 Curriculum Structure",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Weekend",
+                         "Theme",
+                         "Veda (Attention)",
+                         "Dao (Flow)",
+                         "Kami (Practice)",
+                         "Science (Brain)"
+                     ],
+                     [
+                         "1",
+                         "Awakening the Brain",
+                         "Breath awareness",
+                         "Gentle movement flow",
+                         "Daily practice setup",
+                         "What is the brain?"
+                     ],
+                     [
+                         "2",
+                         "Super Focus",
+                         "Focus games",
+                         "Flow without forcing",
+                         "Practice journal",
+                         "Attention and the brain"
+                     ],
+                     [
+                         "3",
+                         "Super Memory",
+                         "Mindful listening",
+                         "Pattern recognition",
+                         "Daily recall practice",
+                         "Memory techniques"
+                     ],
+                     [
+                         "4",
+                         "Super Calm",
+                         "Heart-breath",
+                         "Stillness and flow",
+                         "Gratitude ritual",
+                         "Breath and calm"
+                     ],
+                     [
+                         "5",
+                         "Super Balance",
+                         "Body-mind alignment",
+                         "Natural movement",
+                         "Craft practice",
+                         "Balance and coordination"
+                     ],
+                     [
+                         "6",
+                         "Super Imagination",
+                         "Inner visualization",
+                         "Creative flow",
+                         "Craft and making",
+                         "Creativity and the brain"
+                     ],
+                     [
+                         "7",
+                         "Integration",
+                         "All four streams",
+                         "All four streams",
+                         "All four streams",
+                         "Brain review"
+                     ],
+                     [
+                         "8",
+                         "Practice \u0026 Confidence",
+                         "Presentation practice",
+                         "Flow under pressure",
+                         "Craft showcase",
+                         "Confidence and learning"
+                     ],
+                     [
+                         "9",
+                         "Graduation",
+                         "Ceremony",
+                         "Celebration",
+                         "Certificate",
+                         "Assessment and reflection"
+                     ]
+                 ]
+    },
+    {
+        "text":  "5.4 Assessment \u0026 Certification",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Level",
+                         "Completion",
+                         "Requirements"
+                     ],
+                     [
+                         "Bronze Warrior",
+                         "70–79%",
+                         "Attend 7 of 9 weekends; complete home practice 50%"
+                     ],
+                     [
+                         "Silver Warrior",
+                         "80–89%",
+                         "Attend 8 of 9 weekends; complete home practice 70%; demonstrate all five skills"
+                     ],
+                     [
+                         "Gold Warrior",
+                         "90–99%",
+                         "Attend 9 of 9 weekends; complete home practice 90%; demonstrate leadership"
+                     ],
+                     [
+                         "Platinum Warrior",
+                         "100%",
+                         "All Gold requirements plus peer mentorship and excellence project"
+                     ]
+                 ]
+    },
+    {
+        "text":  "Additional Awards:",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Certificate of Excellence — Top performer",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Certificate of Participation — All participants",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "5.5 Parent Involvement",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Touchpoint",
+                         "Purpose"
+                     ],
+                     [
+                         "Parent orientation (Weekend 1)",
+                         "Explain the Four-Stream Method and home practice"
+                     ],
+                     [
+                         "Weekly parent note",
+                         "Summary of skills and home practice"
+                     ],
+                     [
+                         "Mid-program check-in (Weekend 5)",
+                         "Progress review"
+                     ],
+                     [
+                         "Graduation ceremony (Weekend 9)",
+                         "Celebration and certification"
+                     ]
+                 ]
+    },
+    {
+        "text":  "6. PROGRAM 2: YOUNG CHAMPIONS (AGES 12–17)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "6.1 Program Overview",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Element",
+                         "Details"
+                     ],
+                     [
+                         "Program Name",
+                         "Young Champions"
+                     ],
+                     [
+                         "Subtitle",
+                         "The Four-Stream Brain Gym"
+                     ],
+                     [
+                         "Age Group",
+                         "12–17 years"
+                     ],
+                     [
+                         "Duration",
+                         "12 Weeks"
+                     ],
+                     [
+                         "Format",
+                         "Weekly sessions (2–3 hours) + daily home practice (10–15 minutes)"
+                     ],
+                     [
+                         "Certification Levels",
+                         "Foundation (70–79%), Flow (80–89%), Mastery (90–99%), Leadership (100%)"
+                     ],
+                     [
+                         "Tagline",
+                         "Think Clearly. Act Boldly. Lead Wisely."
+                     ],
+                     [
+                         "Endorsement",
+                         "A Veda Dao Kami Science Program"
+                     ]
+                 ]
+    },
+    {
+        "text":  "6.2 Program Objectives",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "By the end of the 12-week program, each teen will be able to:",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Manage attention and distraction in study and life",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Use memory and study techniques grounded in cognitive science",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Regulate stress and emotion through breath and flow",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Build daily practice and self-discipline",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Set and pursue goals with clarity and purpose",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Lead themselves and others with integrity",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "6.3 Curriculum Structure",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Week",
+                         "Theme",
+                         "Veda (Attention)",
+                         "Dao (Flow)",
+                         "Kami (Practice)",
+                         "Science (Brain)"
+                     ],
+                     [
+                         "1",
+                         "Foundation",
+                         "Breath and awareness",
+                         "Natural rhythm",
+                         "Practice setup",
+                         "Brain basics"
+                     ],
+                     [
+                         "2",
+                         "Focus",
+                         "Attention training",
+                         "Flow in study",
+                         "Daily focus practice",
+                         "Attention science"
+                     ],
+                     [
+                         "3",
+                         "Memory",
+                         "Mindful encoding",
+                         "Pattern and structure",
+                         "Recall practice",
+                         "Memory science"
+                     ],
+                     [
+                         "4",
+                         "Calm",
+                         "Heart-breath",
+                         "Stress-free flow",
+                         "Gratitude practice",
+                         "Stress and the brain"
+                     ],
+                     [
+                         "5",
+                         "Balance",
+                         "Body-mind alignment",
+                         "Movement flow",
+                         "Craft discipline",
+                         "Balance and health"
+                     ],
+                     [
+                         "6",
+                         "Imagination",
+                         "Visualization",
+                         "Creative flow",
+                         "Creative practice",
+                         "Creativity science"
+                     ],
+                     [
+                         "7",
+                         "Purpose",
+                         "Self-inquiry",
+                         "Flow with values",
+                         "Daily purpose practice",
+                         "Goal science"
+                     ],
+                     [
+                         "8",
+                         "Discipline",
+                         "Attention to detail",
+                         "Effortless consistency",
+                         "Craft mastery",
+                         "Habit science"
+                     ],
+                     [
+                         "9",
+                         "Communication",
+                         "Mindful listening",
+                         "Flow in conversation",
+                         "Practice presentations",
+                         "Social brain"
+                     ],
+                     [
+                         "10",
+                         "Leadership",
+                         "Inner clarity",
+                         "Leading without forcing",
+                         "Service practice",
+                         "Leadership science"
+                     ],
+                     [
+                         "11",
+                         "Integration",
+                         "All four streams",
+                         "All four streams",
+                         "All four streams",
+                         "Brain review"
+                     ],
+                     [
+                         "12",
+                         "Graduation",
+                         "Ceremony",
+                         "Celebration",
+                         "Certification",
+                         "Assessment and reflection"
+                     ]
+                 ]
+    },
+    {
+        "text":  "6.4 Assessment \u0026 Certification",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Level",
+                         "Completion",
+                         "Requirements"
+                     ],
+                     [
+                         "Foundation Champion",
+                         "70–79%",
+                         "Attend 9 of 12 weeks; complete home practice 50%"
+                     ],
+                     [
+                         "Flow Champion",
+                         "80–89%",
+                         "Attend 10 of 12 weeks; complete home practice 70%; demonstrate all five skills"
+                     ],
+                     [
+                         "Mastery Champion",
+                         "90–99%",
+                         "Attend 11 of 12 weeks; complete home practice 90%; complete mastery project"
+                     ],
+                     [
+                         "Leadership Champion",
+                         "100%",
+                         "All Mastery requirements plus peer mentorship and community project"
+                     ]
+                 ]
+    },
+    {
+        "text":  "Additional Awards:",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Certificate of Excellence — Top performer",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Certificate of Participation — All participants",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "6.5 Parent \u0026 School Involvement",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Touchpoint",
+                         "Purpose"
+                     ],
+                     [
+                         "Parent/school orientation (Week 1)",
+                         "Explain the Four-Stream Method and outcomes"
+                     ],
+                     [
+                         "Weekly progress note",
+                         "Summary of skills and home practice"
+                     ],
+                     [
+                         "Mid-program review (Week 6)",
+                         "Progress and goal review"
+                     ],
+                     [
+                         "Graduation ceremony (Week 12)",
+                         "Celebration and certification"
+                     ]
+                 ]
+    },
+    {
+        "text":  "7. CERTIFICATION SYSTEM (UNIFIED)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "7.1 Certification Levels",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Program",
+                         "Level 1",
+                         "Level 2",
+                         "Level 3",
+                         "Level 4"
+                     ],
+                     [
+                         "Little Warriors",
+                         "Bronze Warrior (70–79%)",
+                         "Silver Warrior (80–89%)",
+                         "Gold Warrior (90–99%)",
+                         "Platinum Warrior (100%)"
+                     ],
+                     [
+                         "Young Champions",
+                         "Foundation Champion (70–79%)",
+                         "Flow Champion (80–89%)",
+                         "Mastery Champion (90–99%)",
+                         "Leadership Champion (100%)"
+                     ]
+                 ]
+    },
+    {
+        "text":  "7.2 Certificate ID System",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Program",
+                         "Level",
+                         "ID Format"
+                     ],
+                     [
+                         "Little Warriors",
+                         "Bronze",
+                         "VDK-BG-LW-BR-______"
+                     ],
+                     [
+                         "Little Warriors",
+                         "Silver",
+                         "VDK-BG-LW-SV-______"
+                     ],
+                     [
+                         "Little Warriors",
+                         "Gold",
+                         "VDK-BG-LW-GD-______"
+                     ],
+                     [
+                         "Little Warriors",
+                         "Platinum",
+                         "VDK-BG-LW-PL-______"
+                     ],
+                     [
+                         "Little Warriors",
+                         "Excellence",
+                         "VDK-BG-LW-EX-______"
+                     ],
+                     [
+                         "Little Warriors",
+                         "Participation",
+                         "VDK-BG-LW-PA-______"
+                     ],
+                     [
+                         "Young Champions",
+                         "Foundation",
+                         "VDK-BG-YC-FN-______"
+                     ],
+                     [
+                         "Young Champions",
+                         "Flow",
+                         "VDK-BG-YC-FL-______"
+                     ],
+                     [
+                         "Young Champions",
+                         "Mastery",
+                         "VDK-BG-YC-MA-______"
+                     ],
+                     [
+                         "Young Champions",
+                         "Leadership",
+                         "VDK-BG-YC-LD-______"
+                     ],
+                     [
+                         "Young Champions",
+                         "Excellence",
+                         "VDK-BG-YC-EX-______"
+                     ],
+                     [
+                         "Young Champions",
+                         "Participation",
+                         "VDK-BG-YC-PA-______"
+                     ],
+                     [
+                         "Trainer",
+                         "All",
+                         "VDK-BG-TR-______"
+                     ],
+                     [
+                         "Partner",
+                         "All",
+                         "VDK-BG-PT-______"
+                     ]
+                 ]
+    },
+    {
+        "text":  "Verification URL: www.vedadaokamiscience.com/verify",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "7.3 Certificate Design Principles",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Element",
+                         "Specification"
+                     ],
+                     [
+                         "Size",
+                         "A4 Landscape (297 × 210 mm)"
+                     ],
+                     [
+                         "Parent Brand",
+                         "Veda Dao Kami Science (top)"
+                     ],
+                     [
+                         "Division",
+                         "VDKS Brain Gym (sub-header)"
+                     ],
+                     [
+                         "Program",
+                         "Little Warriors / Young Champions"
+                     ],
+                     [
+                         "Endorsement",
+                         "A Veda Dao Kami Science Program"
+                     ],
+                     [
+                         "Four-Stream Motif",
+                         "Four-star ring: Gold (Veda), Orange (Dao), Purple (Kami), White (Science)"
+                     ],
+                     [
+                         "Signature Block",
+                         "Founder, Veda Dao Kami Science + Certified Brain Coach"
+                     ],
+                     [
+                         "QR Code",
+                         "Bottom right for verification"
+                     ],
+                     [
+                         "Color Coding",
+                         "Level-specific border and seal"
+                     ]
+                 ]
+    },
+    {
+        "text":  "8. TRAINER CERTIFICATION FRAMEWORK",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "8.1 Trainer Levels",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Level",
+                         "Title",
+                         "Requirements"
+                     ],
+                     [
+                         "Level 1",
+                         "Certified Little Warriors Coach",
+                         "Complete Little Warriors training; deliver 1 cohort"
+                     ],
+                     [
+                         "Level 2",
+                         "Certified Young Champions Coach",
+                         "Complete Young Champions training; deliver 1 cohort"
+                     ],
+                     [
+                         "Level 3",
+                         "Master Brain Gym Trainer",
+                         "Both programs; 3 cohorts; mentor 1 new trainer"
+                     ],
+                     [
+                         "Level 4",
+                         "VDKS Brain Gym Faculty",
+                         "Master Trainer; curriculum development; quality assurance"
+                     ]
+                 ]
+    },
+    {
+        "text":  "8.2 Trainer Training Curriculum (7 Modules)",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Module",
+                         "Title",
+                         "Content"
+                     ],
+                     [
+                         "1",
+                         "The Four-Stream Method",
+                         "Veda, Dao, Kami, Science — principles and pedagogy"
+                     ],
+                     [
+                         "2",
+                         "Child \u0026 Teen Development",
+                         "Age-appropriate brain, emotion, and social development"
+                     ],
+                     [
+                         "3",
+                         "Little Warriors Curriculum",
+                         "Weekend-by-weekend delivery"
+                     ],
+                     [
+                         "4",
+                         "Young Champions Curriculum",
+                         "Week-by-week delivery"
+                     ],
+                     [
+                         "5",
+                         "Assessment \u0026 Certification",
+                         "Scoring, levels, certificates, verification"
+                     ],
+                     [
+                         "6",
+                         "Safety \u0026 Ethics",
+                         "Child safety, boundaries, parent communication"
+                     ],
+                     [
+                         "7",
+                         "Practice \u0026 Mentorship",
+                         "Supervised delivery and feedback"
+                     ]
+                 ]
+    },
+    {
+        "text":  "8.3 Trainer Certification ID",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Role",
+                         "ID Format"
+                     ],
+                     [
+                         "Little Warriors Coach",
+                         "VDK-BG-TR-LW-______"
+                     ],
+                     [
+                         "Young Champions Coach",
+                         "VDK-BG-TR-YC-______"
+                     ],
+                     [
+                         "Master Trainer",
+                         "VDK-BG-TR-MT-______"
+                     ],
+                     [
+                         "Faculty",
+                         "VDK-BG-TR-FA-______"
+                     ]
+                 ]
+    },
+    {
+        "text":  "9. PARTNER CERTIFICATION FRAMEWORK",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "9.1 Partner Types",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Type",
+                         "Description",
+                         "Scope"
+                     ],
+                     [
+                         "Coaching Class Partner",
+                         "Local coaching center delivering programs",
+                         "One or both programs"
+                     ],
+                     [
+                         "School Partner",
+                         "School integrating program into curriculum",
+                         "One or both programs"
+                     ],
+                     [
+                         "Corporate Partner",
+                         "Organization offering program to employees\u0027 children",
+                         "One or both programs"
+                     ]
+                 ]
+    },
+    {
+        "text":  "9.2 Partner Requirements",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Requirement",
+                         "Details"
+                     ],
+                     [
+                         "Certified Trainer",
+                         "At least one Level 1 or Level 2 certified trainer"
+                     ],
+                     [
+                         "Brand Compliance",
+                         "Use approved materials and certificates"
+                     ],
+                     [
+                         "Quality Standards",
+                         "Follow curriculum and assessment guidelines"
+                     ],
+                     [
+                         "Reporting",
+                         "Submit cohort results for verification"
+                     ],
+                     [
+                         "Renewal",
+                         "Annual review and renewal"
+                     ]
+                 ]
+    },
+    {
+        "text":  "9.3 Partner ID",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Type",
+                         "ID Format"
+                     ],
+                     [
+                         "Coaching Class Partner",
+                         "VDK-BG-PT-CC-______"
+                     ],
+                     [
+                         "School Partner",
+                         "VDK-BG-PT-SC-______"
+                     ],
+                     [
+                         "Corporate Partner",
+                         "VDK-BG-PT-CO-______"
+                     ]
+                 ]
+    },
+    {
+        "text":  "10. ASSESSMENT \u0026 MEASUREMENT FRAMEWORK",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "10.1 Assessment Methods",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Method",
+                         "What It Measures",
+                         "When"
+                     ],
+                     [
+                         "Trainer Observation",
+                         "Focus, calm, balance, participation",
+                         "Every weekend"
+                     ],
+                     [
+                         "Skill Demonstrations",
+                         "Memory, imagination, practice",
+                         "Weekends 4, 6, 8"
+                     ],
+                     [
+                         "Home Practice Log",
+                         "Consistency and effort",
+                         "Weekly"
+                     ],
+                     [
+                         "Parent Feedback",
+                         "Behavior and confidence at home",
+                         "Mid and end"
+                     ],
+                     [
+                         "Self-Reflection",
+                         "Child/teen self-awareness",
+                         "Start and end"
+                     ],
+                     [
+                         "Final Assessment",
+                         "Overall completion and level",
+                         "Final weekend"
+                     ]
+                 ]
+    },
+    {
+        "text":  "10.2 Scoring Rubric",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Criterion",
+                         "Weight",
+                         "Description"
+                     ],
+                     [
+                         "Attendance",
+                         "25%",
+                         "Weekends attended"
+                     ],
+                     [
+                         "Home Practice",
+                         "25%",
+                         "Daily practice completion"
+                     ],
+                     [
+                         "Skill Demonstration",
+                         "30%",
+                         "Five Super Skills"
+                     ],
+                     [
+                         "Participation \u0026 Conduct",
+                         "20%",
+                         "Engagement, teamwork, respect"
+                     ]
+                 ]
+    },
+    {
+        "text":  "10.3 Leading Indicators (Progress Signals)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Improved attention span in sessions",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Better recall of practiced material",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Calmer response to challenges",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Improved balance and coordination",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Greater willingness to participate",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Parent reports of confidence at home",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "10.4 Lagging Indicators (Outcomes)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Completion of program and certification level",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Parent-reported behavioral improvements",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "School-reported focus improvements (if applicable)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Child/teen self-reported confidence",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "11. TOOLS \u0026 TEMPLATES (MASTER LIST)",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "#",
+                         "Tool",
+                         "Purpose"
+                     ],
+                     [
+                         "1",
+                         "Program Handbook — Little Warriors",
+                         "Trainer and parent guide"
+                     ],
+                     [
+                         "2",
+                         "Program Handbook — Young Champions",
+                         "Trainer and parent guide"
+                     ],
+                     [
+                         "3",
+                         "Session Plan Templates",
+                         "Weekend/weekly session structure"
+                     ],
+                     [
+                         "4",
+                         "Home Practice Log",
+                         "Daily practice tracking"
+                     ],
+                     [
+                         "5",
+                         "Trainer Observation Sheet",
+                         "Skill assessment"
+                     ],
+                     [
+                         "6",
+                         "Parent Feedback Form",
+                         "Progress and behavior feedback"
+                     ],
+                     [
+                         "7",
+                         "Self-Reflection Form",
+                         "Child/teen self-assessment"
+                     ],
+                     [
+                         "8",
+                         "Certificate Templates (14)",
+                         "Bronze to Platinum; Foundation to Leadership; Excellence; Participation; Trainer; Partner"
+                     ],
+                     [
+                         "9",
+                         "Badge, Medal, Trophy Designs",
+                         "Recognition items"
+                     ],
+                     [
+                         "10",
+                         "Digital Certificate Template",
+                         "Social media sharing"
+                     ],
+                     [
+                         "11",
+                         "Verification Page",
+                         "Online certificate verification"
+                     ],
+                     [
+                         "12",
+                         "Graduation Ceremony Kit",
+                         "Event materials"
+                     ],
+                     [
+                         "13",
+                         "Enrollment Form",
+                         "Registration and consent"
+                     ],
+                     [
+                         "14",
+                         "Parent Orientation Deck",
+                         "Program introduction"
+                     ],
+                     [
+                         "15",
+                         "Trainer Certification Pack",
+                         "Trainer training and certification"
+                     ]
+                 ]
+    },
+    {
+        "text":  "12. OPERATIONAL FRAMEWORK",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "12.1 Cohort Structure",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Program",
+                         "Cohort Size",
+                         "Trainer Ratio"
+                     ],
+                     [
+                         "Little Warriors",
+                         "12–16 children",
+                         "1 trainer + 1 assistant"
+                     ],
+                     [
+                         "Young Champions",
+                         "12–20 teens",
+                         "1 trainer + 1 assistant"
+                     ]
+                 ]
+    },
+    {
+        "text":  "12.2 Session Format",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Program",
+                         "Session Length",
+                         "Structure"
+                     ],
+                     [
+                         "Little Warriors",
+                         "2–3 hours",
+                         "Warm-up (15m) + Four-Stream activities (90m) + Practice (15m) + Reflection (15m)"
+                     ],
+                     [
+                         "Young Champions",
+                         "2–3 hours",
+                         "Check-in (15m) + Four-Stream activities (90m) + Practice (15m) + Reflection (15m)"
+                     ]
+                 ]
+    },
+    {
+        "text":  "12.3 Home Practice",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Program",
+                         "Daily Time",
+                         "Format"
+                     ],
+                     [
+                         "Little Warriors",
+                         "5–10 minutes",
+                         "Parent-guided or app-guided"
+                     ],
+                     [
+                         "Young Champions",
+                         "10–15 minutes",
+                         "Self-guided with log"
+                     ]
+                 ]
+    },
+    {
+        "text":  "12.4 Quality Assurance",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Check",
+                         "Frequency"
+                     ],
+                     [
+                         "Trainer observation",
+                         "Every cohort"
+                     ],
+                     [
+                         "Parent feedback",
+                         "Mid and end of program"
+                     ],
+                     [
+                         "Certificate audit",
+                         "Every cohort"
+                     ],
+                     [
+                         "Partner review",
+                         "Annual"
+                     ],
+                     [
+                         "Curriculum review",
+                         "Annual"
+                     ]
+                 ]
+    },
+    {
+        "text":  "13. MARKETING \u0026 COMMUNICATION FRAMEWORK",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "13.1 Key Messages",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Audience",
+                         "Message"
+                     ],
+                     [
+                         "Parents (6–11)",
+                         "\"Train Your Brain Like a Superhero! Give your child focus, memory, calm, balance, and imagination — rooted in four streams of wisdom and modern science.\""
+                     ],
+                     [
+                         "Parents/Teens (12–17)",
+                         "\"Think Clearly. Act Boldly. Lead Wisely. A 12-week brain gym for teens, built on the Four-Stream Method.\""
+                     ],
+                     [
+                         "Schools",
+                         "\"A structured, evidence-informed brain training program for students — delivered by certified VDKS Brain Gym trainers.\""
+                     ],
+                     [
+                         "Partners",
+                         "\"Bring VDKS Brain Gym to your community with certified training, proven curriculum, and full brand support.\""
+                     ]
+                 ]
+    },
+    {
+        "text":  "13.2 Brand Voice for Education",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Do",
+                         "Don\u0027t"
+                     ],
+                     [
+                         "Be warm, encouraging, and clear",
+                         "Don\u0027t be preachy or academic"
+                     ],
+                     [
+                         "Use simple language for children",
+                         "Don\u0027t use jargon"
+                     ],
+                     [
+                         "Speak to parents as partners",
+                         "Don\u0027t overpromise outcomes"
+                     ],
+                     [
+                         "Emphasize practice and play",
+                         "Don\u0027t make claims of guaranteed results"
+                     ],
+                     [
+                         "Respect child safety and dignity",
+                         "Don\u0027t use fear-based marketing"
+                     ]
+                 ]
+    },
+    {
+        "text":  "13.3 Content Pillars",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Pillar",
+                         "Frequency",
+                         "Example"
+                     ],
+                     [
+                         "Four-Stream Tips",
+                         "Weekly",
+                         "\"Veda Tip: 3-minute breath before homework\""
+                     ],
+                     [
+                         "Super Skill of the Week",
+                         "Weekly",
+                         "\"Super Calm: the heart-breath technique\""
+                     ],
+                     [
+                         "Parent Guide",
+                         "Bi-weekly",
+                         "\"How to support home practice\""
+                     ],
+                     [
+                         "Trainer Spotlight",
+                         "Monthly",
+                         "\"Meet our certified coach\""
+                     ],
+                     [
+                         "Graduation Stories",
+                         "Per cohort",
+                         "\"Little Warriors graduation highlights\""
+                     ]
+                 ]
+    },
+    {
+        "text":  "14. PRICING \u0026 PACKAGING FRAMEWORK (STRUCTURE)",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Offering",
+                         "Format",
+                         "Notes"
+                     ],
+                     [
+                         "Little Warriors — Group Cohort",
+                         "9 weekends",
+                         "Standard pricing"
+                     ],
+                     [
+                         "Young Champions — Group Cohort",
+                         "12 weeks",
+                         "Standard pricing"
+                     ],
+                     [
+                         "School Partnership",
+                         "Per cohort",
+                         "Custom pricing"
+                     ],
+                     [
+                         "Coaching Class Partnership",
+                         "License + per cohort",
+                         "Partner pricing"
+                     ],
+                     [
+                         "Trainer Certification",
+                         "Per trainee",
+                         "Certification fee"
+                     ],
+                     [
+                         "Materials \u0026 Certification Kit",
+                         "Per cohort",
+                         "Certificates, badges, medals"
+                     ],
+                     [
+                         "Graduation Ceremony Package",
+                         "Per cohort",
+                         "Event kit"
+                     ]
+                 ]
+    },
+    {
+        "text":  "(Pricing values to be set separately by management.)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "15. COMPLIANCE \u0026 SAFETY FRAMEWORK",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Area",
+                         "Requirement"
+                     ],
+                     [
+                         "Child Safety",
+                         "Background checks for trainers; safe environment; clear boundaries"
+                     ],
+                     [
+                         "Parental Consent",
+                         "Signed enrollment and consent forms"
+                     ],
+                     [
+                         "Data Privacy",
+                         "Secure storage of child data; consent for photos"
+                     ],
+                     [
+                         "Scientific Humility",
+                         "No medical claims; no guaranteed outcomes"
+                     ],
+                     [
+                         "Brand Integrity",
+                         "Approved materials only; no unauthorized modifications"
+                     ],
+                     [
+                         "Certificate Integrity",
+                         "Unique IDs; online verification; audit trail"
+                     ],
+                     [
+                         "Legacy Certificates",
+                         "Previous certificates remain valid; verification supports legacy lookup"
+                     ]
+                 ]
+    },
+    {
+        "text":  "16. IMPLEMENTATION ROADMAP",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Phase",
+                         "Timeline",
+                         "Activities"
+                     ],
+                     [
+                         "Phase 1: Foundation",
+                         "Month 1",
+                         "Approve framework; finalize names and logos; set up certificate ID system"
+                     ],
+                     [
+                         "Phase 2: Curriculum",
+                         "Month 2",
+                         "Write Little Warriors and Young Champions handbooks; session plans"
+                     ],
+                     [
+                         "Phase 3: Certification",
+                         "Month 3",
+                         "Design 14 certificate templates; badges; medals; trophies; verification page"
+                     ],
+                     [
+                         "Phase 4: Trainer Training",
+                         "Month 4",
+                         "Develop 7-module trainer curriculum; certify first trainers"
+                     ],
+                     [
+                         "Phase 5: Pilot",
+                         "Month 5",
+                         "Run pilot cohorts for both programs; collect feedback"
+                     ],
+                     [
+                         "Phase 6: Launch",
+                         "Month 6",
+                         "Official launch; marketing; partner onboarding"
+                     ],
+                     [
+                         "Phase 7: Scale",
+                         "Month 7+",
+                         "Expand cohorts; onboard partners; annual review"
+                     ]
+                 ]
+    },
+    {
+        "text":  "17. GOVERNANCE",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Role",
+                         "Responsibility"
+                     ],
+                     [
+                         "Founder \u0026 Director",
+                         "Overall vision, brand, final approvals"
+                     ],
+                     [
+                         "Program Director",
+                         "Curriculum, trainer certification, quality"
+                     ],
+                     [
+                         "Operations Manager",
+                         "Cohorts, logistics, certificates, verification"
+                     ],
+                     [
+                         "Marketing Lead",
+                         "Communications, parent engagement, partner outreach"
+                     ],
+                     [
+                         "Trainers",
+                         "Delivery, assessment, parent communication"
+                     ],
+                     [
+                         "Partners",
+                         "Local delivery under brand guidelines"
+                     ]
+                 ]
+    },
+    {
+        "text":  "18. DOCUMENT CONTROL",
+        "type":  "paragraph"
+    },
+    {
+        "type":  "table",
+        "rows":  [
+                     [
+                         "Item",
+                         "Detail"
+                     ],
+                     [
+                         "Document Title",
+                         "VDKS Brain Gym — Complete Basic Framework"
+                     ],
+                     [
+                         "Version",
+                         "1.0"
+                     ],
+                     [
+                         "Date",
+                         "2026"
+                     ],
+                     [
+                         "Owner",
+                         "Veda Dao Kami Science"
+                     ],
+                     [
+                         "Review Cycle",
+                         "Annual"
+                     ],
+                     [
+                         "Next Review",
+                         "2027"
+                     ]
+                 ]
+    },
+    {
+        "text":  "NEXT STEPS — WHAT WE CREATE ONE BY ONE",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "This framework is the master structure. From here, we build each component separately, in this order:",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Little Warriors Program Handbook (full curriculum, session plans, home practice)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Young Champions Program Handbook (full curriculum, session plans, home practice)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Certificate Templates Pack (14 templates, fully written)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Trainer Certification Pack (7-module curriculum + assessment)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Partner Certification Pack (agreements, standards, reporting)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Assessment Tools (observation sheets, feedback forms, logs)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Graduation Ceremony Kit (invitations, backdrop, booklet)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Verification Page (web copy and structure)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Marketing Kit (parent deck, social posts, brochure)",
+        "type":  "paragraph"
+    },
+    {
+        "text":  "Operations Manual (cohort management, certificates, QA)",
+        "type":  "paragraph"
+    }
+]

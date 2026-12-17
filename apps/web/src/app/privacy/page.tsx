@@ -1,0 +1,5 @@
+import type { Metadata } from 'next';
+export const metadata: Metadata = { title: 'Privacy Policy', description: 'Privacy information for Sai Meditation and VDK Science Brain Gym.' };
+export default function PrivacyPage() {
+  return <><section className="page-hero"><p className="eyebrow">YOUR INFORMATION</p><h1>Privacy Policy</h1></section><section className="section-wrap prose"><h2>Information we collect</h2><p>We collect only information submitted for account, enquiry, enrolment or discovery-session purposes, including contact details and a child&apos;s age where needed.</p><h2>Use and storage</h2><p>Submitted information is used to respond to requests and operate approved educational services. Booking requests are stored as unconfirmed requests until an authorized administrator confirms them.</p><h2>Consent</h2><p>Consent references and publication consent are required before testimonials or identifiable media are published. Data minimization and deletion requests may be submitted through an authorized administrator.</p></section></>;
+}
