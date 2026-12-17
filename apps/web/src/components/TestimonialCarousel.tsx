@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { ArrowLeft, ArrowRight } from './Icons';
 
 const testimonials = [
   {
@@ -32,9 +33,9 @@ export function TestimonialCarousel() {
         <footer><strong>{item.name}</strong><small>{item.detail}</small></footer>
       </blockquote>
       <div className="testimonial-controls">
-        <button type="button" aria-label="Previous testimonial" onClick={() => setActive((active + testimonials.length - 1) % testimonials.length)}>←</button>
+        <button type="button" aria-label="Previous testimonial" onClick={() => setActive((active + testimonials.length - 1) % testimonials.length)}><ArrowLeft/></button>
         <div>{testimonials.map((_, index) => <button key={index} type="button" aria-label={`Show testimonial ${index + 1}`} aria-pressed={active === index} className={active === index ? 'selected' : ''} onClick={() => setActive(index)} />)}</div>
-        <button type="button" aria-label="Next testimonial" onClick={() => setActive((active + 1) % testimonials.length)}>→</button>
+        <button type="button" aria-label="Next testimonial" onClick={() => setActive((active + 1) % testimonials.length)}><ArrowRight/></button>
       </div>
     </div>
   );
