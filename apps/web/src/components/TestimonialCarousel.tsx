@@ -23,19 +23,26 @@ const testimonials = [
 
 export function TestimonialCarousel() {
   const [active, setActive] = useState(0);
-  const item = testimonials[active];
+  const step = (by: number) => setActive((active + by + testimonials.length) % testimonials.length);
 
   return (
-    <div className="testimonial-carousel" role="region" aria-roledescription="carousel" aria-label="Parent testimonials">
-      <blockquote key={active}>
-        <span aria-hidden="true">“</span>
-        <p>{item.quote}</p>
-        <footer><strong>{item.name}</strong><small>{item.detail}</small></footer>
-      </blockquote>
-      <div className="testimonial-controls">
-        <button type="button" aria-label="Previous testimonial" onClick={() => setActive((active + testimonials.length - 1) % testimonials.length)}><ArrowLeft/></button>
-        <div>{testimonials.map((_, index) => <button key={index} type="button" aria-label={`Show testimonial ${index + 1}`} aria-pressed={active === index} className={active === index ? 'selected' : ''} onClick={() => setActive(index)} />)}</div>
-        <button type="button" aria-label="Next testimonial" onClick={() => setActive((active + 1) % testimonials.length)}><ArrowRight/></button>
+    <div className="voices" role="region" aria-roledescription="carousel" aria-label="Parent testimonials">
+      <div className="voices-stage" aria-live="polite">
+        {testimonials.map((item, index) => (
+          <blockquote key={item.name} className={active === index ? 'active' : ''} aria-hidden={active !== index}>
+            <p>“{item.quote}”</p>
+            <footer><strong>{item.name}</strong>{item.detail}</footer>
+          </blockquote>
+        ))}
+      </div>
+      <div className="voices-nav">
+        <div className="voices-names">
+          {testimonials.map((item, index) => <button key={item.name} type="button" aria-label={`Show testimonial ${index + 1}, ${item.name}`} aria-pressed={active === index} onClick={() => setActive(index)}>{item.name}</button>)}
+        </div>
+        <div className="voices-arrows">
+          <button type="button" aria-label="Previous testimonial" onClick={() => step(-1)}><ArrowLeft/></button>
+          <button type="button" aria-label="Next testimonial" onClick={() => step(1)}><ArrowRight/></button>
+        </div>
       </div>
     </div>
   );
