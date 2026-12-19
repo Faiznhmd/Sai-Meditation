@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { FormEvent, useState } from 'react';
 
 export function EnrolmentForm() {
@@ -45,6 +46,7 @@ export function EnrolmentForm() {
       <label>Preferred program<select name="program" required defaultValue=""><option value="" disabled>Select a pathway</option><option value="Brain Sprouts">Brain Sprouts — Ages 6–8</option><option value="Brain Explorers">Brain Explorers — Ages 9–11</option><option value="Brain Strategists">Brain Strategists — Ages 12–14</option><option value="Brain Optimizers">Brain Optimizers — Ages 15–16</option></select></label>
       <label>Additional information<textarea name="message" maxLength={2000} rows={4} /></label>
       <label className="consent"><input type="checkbox" name="consent" required />I consent to contact regarding this enrolment enquiry.</label>
+      <p className="form-policy">See how we look after your details in our <Link href="/privacy">Privacy Policy</Link>.</p>
       {error && <p className="form-error" role="alert">{error}</p>}
       {message && <p className="form-success" role="status">{message}</p>}
       <button className="button saffron" type="submit" disabled={pending}>{pending ? 'Submitting...' : 'Submit enrolment enquiry'}</button>
