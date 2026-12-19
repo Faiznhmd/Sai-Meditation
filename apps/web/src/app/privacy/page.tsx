@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 
+const privacyEmail = 'hemantshastree@gmail.com';
+
 export const metadata: Metadata = { title: 'Privacy Policy', description: 'What Sai Meditation and VDK Science Brain Gym collect, why, where it is stored and the choices you have.' };
 
 /* Every statement here describes what the website and portal actually do. Update it when the forms, storage or providers change. */
@@ -20,8 +22,10 @@ const sections = [
   { id: 'certificates', title: 'Certificate verification' },
   { id: 'cookies', title: 'Cookies' },
   { id: 'storage', title: 'Storage and security' },
+  { id: 'keeping', title: 'How long we keep it' },
   { id: 'choices', title: 'Your choices' },
   { id: 'changes', title: 'Changes' },
+  { id: 'contact', title: 'Contact' },
 ];
 
 export default function PrivacyPage() {
@@ -30,7 +34,7 @@ export default function PrivacyPage() {
     <div className="section-wrap policy">
       <nav className="policy-nav" aria-label="Privacy policy sections"><ul>{sections.map(item => <li key={item.id}><a href={`#${item.id}`}>{item.title}</a></li>)}</ul></nav>
       <div className="policy-body">
-        <p className="policy-lead">This policy covers the Sai Meditation website and the VDK Science Brain Gym portal. We collect what you choose to give us through a form or an account, and the basic technical details needed to run the site.</p>
+        <p className="policy-lead">Sai Meditation runs VDK Science Brain Gym, a program of Veda Dao Kami Science. This policy covers our website and portal. We collect what you choose to give us through a form or an account, and the basic technical details needed to run the site.</p>
 
         <section id="collect"><h2>What we collect</h2><dl>{collected.map(item => <div key={item.title}><dt>{item.title}</dt><dd>{item.text}</dd></div>)}</dl></section>
 
@@ -58,15 +62,23 @@ export default function PrivacyPage() {
 
         <section id="storage"><h2>Storage and security</h2>
           <p>The website runs on Vercel, and our database is hosted by Neon in Singapore. These companies process information so the service can run, including technical details such as your IP address, which also helps us block abuse. Connections are encrypted, and access to records in the portal depends on each person’s role.</p>
-          <p>No online service can promise perfect security. We keep information for as long as it is needed for the purpose you gave it for.</p>
+          <p>No online service can promise perfect security.</p>
         </section>
+
+        <section id="keeping"><h2>How long we keep it</h2><dl>
+          <div><dt>Requests and enquiries</dt><dd>While we are answering you and arranging a session or place. After that, you can ask us to delete them at any time.</dd></div>
+          <div><dt>Accounts and learner records</dt><dd>While the child is taking part, and afterwards only as long as we need them for progress records, certificates or legal duties.</dd></div>
+          <div><dt>Certificates</dt><dd>For as long as a certificate may need to be verified.</dd></div>
+        </dl></section>
 
         <section id="choices"><h2>Your choices</h2>
           <p>You can ask us to show you the information we hold about you or your child, correct it, or delete it. You can also withdraw a consent you gave earlier. Some records, such as issued certificates, may need to be kept so they can still be verified.</p>
-          <p>To make a request, speak to your program contact or reach us through the <Link href="/contact">contact page</Link>. We may need to confirm who you are first.</p>
+          <p>To make a request, email <a href={`mailto:${privacyEmail}`}>{privacyEmail}</a>. We may need to confirm who you are first.</p>
         </section>
 
         <section id="changes"><h2>Changes</h2><p>If this policy changes, we will update this page and the date at the top.</p></section>
+
+        <section id="contact"><h2>Contact</h2><p>For any privacy question, request or complaint, write to <a href={`mailto:${privacyEmail}`}>{privacyEmail}</a>. To talk about our programs, use the <Link href="/contact">contact page</Link>.</p></section>
       </div>
     </div>
   </>;
