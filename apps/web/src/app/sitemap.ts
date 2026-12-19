@@ -1,2 +1,2 @@
 import type { MetadataRoute } from 'next';
-export default function sitemap():MetadataRoute.Sitemap {const base=process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';return ['','/about','/brain-jam/little-warriors','/brain-jam/young-champions','/franchise','/gallery','/contact','/enrolment','/privacy','/terms','/certificate-verification','/content-notes'].map(path=>({url:`${base}${path}`}));}
+export default function sitemap():MetadataRoute.Sitemap {const base=process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000';return ['','/about','/brain-gym/little-warriors','/brain-gym/young-champions','/franchise','/gallery','/contact','/enrolment','/privacy','/terms','/certificate-verification','/content-notes'].map(path=>({url:`${base}${path}`}));}
