@@ -4,12 +4,12 @@ test('homepage navigation, carousel and accessible content',async({page})=>{
  await page.goto('/');await expect(page.getByRole('heading',{level:1})).toContainText('Sai Meditation');
  await page.getByRole('button',{name:'Show slide 1'}).click();await page.getByRole('button',{name:'Next slide'}).click();await expect(page.getByRole('group',{name:'2 of 3'})).toBeVisible();
  await page.getByRole('button',{name:'Show slide 3'}).click();await expect(page.getByRole('group',{name:'3 of 3'})).toBeVisible();
- await page.getByRole('button',{name:'Brain Jam'}).click();await page.getByRole('link',{name:'Little Warriors'}).click();await expect(page.getByRole('heading',{level:1})).toHaveText('Little Warriors');
+ await page.getByRole('button',{name:'Brain Gym'}).click();await page.getByRole('link',{name:'Little Warriors'}).click();await expect(page.getByRole('heading',{level:1})).toHaveText('Little Warriors');
  await page.goto('/');const audit=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa']).analyze();expect(audit.violations).toEqual([]);
 });
 test('all required pages render without horizontal overflow on mobile',async({page})=>{
  await page.setViewportSize({width:390,height:844});
- for(const path of ['/','/about','/brain-jam/little-warriors','/brain-jam/young-champions','/franchise','/gallery','/contact','/enrolment','/login','/portal','/content-notes']){await page.goto(path);await expect(page.getByRole('heading',{level:1})).toBeVisible();expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBe(true);}
+ for(const path of ['/','/about','/brain-gym/little-warriors','/brain-gym/young-champions','/franchise','/gallery','/contact','/enrolment','/login','/portal','/content-notes']){await page.goto(path);await expect(page.getByRole('heading',{level:1})).toBeVisible();expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBe(true);}
  await page.getByRole('button',{name:'Toggle navigation'}).click();await expect(page.getByRole('navigation')).toBeVisible();await page.getByRole('link',{name:'About',exact:true}).click();await expect(page).toHaveURL(/about/);
 });
 test('account form reports service errors without claiming success',async({page})=>{
