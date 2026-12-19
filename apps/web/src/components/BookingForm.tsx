@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { FormEvent, useState } from 'react';
 
 export function BookingForm() {
@@ -74,6 +75,7 @@ export function BookingForm() {
         <input type="checkbox" name="consent" required />
         I consent to the use of these details to respond to this discovery-session request.
       </label>
+      <p className="form-policy">See how we look after your details in our <Link href="/privacy">Privacy Policy</Link>.</p>
       {error && <p className="form-error" role="alert">{error}</p>}
       {message && <p className="form-success" role="status">{message}</p>}
       <button className="button saffron" type="submit" disabled={pending}>
