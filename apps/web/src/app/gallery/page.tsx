@@ -1,4 +1,21 @@
 import type { Metadata } from 'next';
-import { photos } from '@/data/content';
-export const metadata: Metadata = {title:'Gallery'};
-export default function Gallery(){return <><section className="page-hero"><p className="eyebrow">A LITTLE SPACE FOR INSPIRATION</p><h1>Learning. Stillness. Discovery.</h1><p>A visual moodboard of the spirit behind the program.</p></section><section className="section-wrap"><p className="gallery-note">Illustrative stock photography, not photographs of Sai Meditation facilities, students or classes. An authentic program gallery awaits approved photographs and participant consent.</p><div className="gallery-grid">{[{src:photos.hero,title:'A moment of stillness',alt:'A person practicing meditation outdoors'},{src:photos.learning,title:'The joy of discovery',alt:'A child with learning materials'},{src:photos.nature,title:'Room to grow',alt:'Deer in a sunlit green woodland'}].map(p=><figure key={p.title}><img src={p.src} alt={p.alt} loading="lazy"/><figcaption>{p.title}<small>Illustrative photograph · Unsplash</small></figcaption></figure>)}</div></section></>;}
+import Image from 'next/image';
+import { galleryChapters } from '@/data/content';
+
+export const metadata: Metadata = { title: 'Gallery' };
+
+export default function Gallery() {
+  return <>
+    <section className="page-hero"><p className="eyebrow">A LITTLE SPACE FOR INSPIRATION</p><h1>Learning. Stillness. Discovery.</h1><p>A visual moodboard of the spirit behind the program.</p></section>
+    <div className="section-wrap gallery">
+      {galleryChapters.map((chapter,i) => <section key={chapter.title} className="gallery-chapter" aria-labelledby={`chapter-${i+1}`}>
+        <div className="gallery-heading"><h2 id={`chapter-${i+1}`}>{chapter.title}</h2><p>{chapter.text}</p></div>
+        <div className="gallery-mosaic">{chapter.photos.map((photo,j) => <figure key={photo.src}>
+          <Image src={photo.src} alt={photo.alt} fill preload={i === 0 && j === 0} sizes={j === 0 ? '(max-width: 800px) 100vw, 45vw' : '(max-width: 800px) 50vw, 23vw'}/>
+          <figcaption>{photo.label}</figcaption>
+        </figure>)}</div>
+      </section>)}
+      <p className="gallery-note">Illustrative stock photography from Unsplash, not photographs of Sai Meditation facilities, students or classes. An authentic program gallery awaits approved photographs and participant consent.</p>
+    </div>
+  </>;
+}
