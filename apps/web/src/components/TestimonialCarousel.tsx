@@ -5,16 +5,19 @@ import { ArrowLeft, ArrowRight } from './Icons';
 
 const testimonials = [
   {
+    theme: 'On memory and confidence',
     quote: "After just one month, my daughter's memory improved so much she could recall entire chapters. Her confidence has soared!",
     name: 'Mrs. Ketaki Sharma',
     detail: 'Parent of 12-year-old daughter',
   },
   {
+    theme: 'On focus and homework',
     quote: 'The focus techniques helped my son reduce homework time by 2 hours daily while scoring higher marks. This program is life-changing!',
     name: 'Mr. Raviraj Patel',
     detail: 'Parent of 14-year-old son',
   },
   {
+    theme: 'On exams and competition',
     quote: 'My child went from hitting mental blocks during exams to winning a national memory competition. The transformation is unbelievable.',
     name: 'Mrs. Rajamma Reddy',
     detail: 'Parent of 16-year-old son',
@@ -30,7 +33,7 @@ export function TestimonialCarousel() {
       <div className="voices-stage" aria-live="polite">
         {testimonials.map((item, index) => (
           <blockquote key={item.name} className={active === index ? 'active' : ''} aria-hidden={active !== index}>
-            <p>“{item.quote}”</p>
+            <div><small>{item.theme}</small><p>“{item.quote}”</p></div>
             <footer><strong>{item.name}</strong>{item.detail}</footer>
           </blockquote>
         ))}
