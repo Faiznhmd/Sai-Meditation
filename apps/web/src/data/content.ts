@@ -142,3 +142,22 @@ export function programDetail(slug: ProgramSlug) {
     touchpoints: rows(blocks(5, involvement)).slice(1).map(([touchpoint, purpose]) => { const { label, detail } = bracketed(touchpoint); return { title: label, when: detail || 'Every week', purpose }; }),
   };
 }
+
+/** About page content, read from the landing document and the framework's Four-Stream chapter. */
+export function aboutDetail() {
+  const rows = (title: string) => frameworkSection(title).find(b => b.rows)?.rows?.slice(1) ?? [];
+  const text = (title: string) => frameworkSection(title).filter(b => b.text).map(b => b.text!);
+  const [, intro, ...statements] = section('ABOUT VDK SCIENCE BRAIN GYM').map(b => titled(b.text ?? ''));
+  const [ruleIntro, rulePrinciple] = text('4.3 The Seven-Second Rule (Child Adaptation)');
+  const [heartIntro, heartLine = '', heartNote] = text('4.4 The Heart-First Principle (Child Adaptation)');
+  const split = heartLine.indexOf('."');
+  const seconds = (value: string) => value.match(/\d+/g)!.map(Number);
+  return {
+    intro: intro.title,
+    statements: statements.map(s => ({ label: s.title.replace(/^Our /, ''), text: s.text })),
+    streams: rows('4.1 The Four Streams').map(([name, civilization, principle, practice]) => ({ name, civilization, principle, practice })),
+    skills: rows('4.2 The Five Super Skills').map(([name, primary, secondary]) => ({ name, primary, secondary: secondary.split(' + ') })),
+    rule: { intro: ruleIntro, principle: rulePrinciple.replace(/^Principle:\s*/, ''), ages: rows('4.3 The Seven-Second Rule (Child Adaptation)').map(([ages, hold, method]) => { const [from, to = from] = seconds(hold); return { ages, hold, method, from, to }; }) },
+    heart: { intro: heartIntro, quote: heartLine.slice(1, split + 1), line: heartLine.slice(split + 2).trim(), note: heartNote },
+  };
+}
